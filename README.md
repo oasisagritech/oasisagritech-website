@@ -4,6 +4,8 @@ Shared website section for independent research projects.
 
 - [Fish monitoring](https://github.com/oasisagritech/oasis-fish-monitoring)
 - [Chicken sounds monitoring](https://github.com/oasisagritech/oasis-chicken-sounds-monitoring)
+- [HerdWatch: barn heat-stress observation node and tools](https://github.com/oasisagritech/ptadsp-observation-tools) ([live page](https://oasisagritech.org/products/ptadsp/))
+- [Hatch listener: incubation-tray sound study](https://github.com/oasisagritech/oasis-hatch-listener) ([live page](https://oasisagritech.org/products/hatch/))
 - [Drumline: ant vibration listening and insect pest detection](https://github.com/oasisagritech/oasis-drumline) ([live page](https://oasisagritech.org/products/drumline/))
 - [PivotEye: pivot-mounted potato field scanner](https://github.com/oasisagritech/oasis-pivoteye) ([live page](https://oasisagritech.org/products/pivoteye/))
 
