@@ -1,46 +1,60 @@
-# Oasis animal monitoring
+# Oasis Agritech: research instruments and prototypes
 
-Shared website section for independent research projects.
+Pages and presentation code for [oasisagritech.org](https://oasisagritech.org/), an open agricultural engineering project that designs sensing instruments for farms, fish ponds, apiaries and small food businesses in Egypt and the wider Middle East and North Africa. Every instrument has its own repository, and every release is archived on Zenodo with a DOI.
 
-- [Fish monitoring](https://github.com/oasisagritech/oasis-fish-monitoring)
-- [Chicken sounds monitoring](https://github.com/oasisagritech/oasis-chicken-sounds-monitoring)
-- [HerdWatch: barn heat-stress observation node and tools](https://github.com/oasisagritech/ptadsp-observation-tools) ([live page](https://oasisagritech.org/products/ptadsp/))
-- [Hatch listener: incubation-tray sound study](https://github.com/oasisagritech/oasis-hatch-listener) ([live page](https://oasisagritech.org/products/hatch/))
-- [Drumline: ant vibration listening and insect pest detection](https://github.com/oasisagritech/oasis-drumline) ([live page](https://oasisagritech.org/products/drumline/))
-- [PivotEye: pivot-mounted potato field scanner](https://github.com/oasisagritech/oasis-pivoteye) ([live page](https://oasisagritech.org/products/pivoteye/))
+The site lists **22 instruments**. None has finished a field trial yet. Their stages, as shown on the site:
 
-- [Wool Ridge: sheep-wool planting strips for drip-irrigated potato ridges](https://github.com/oasisagritech/oasis-wool-ridge) ([live page](https://oasisagritech.org/products/wool-ridge/))
+- **Concept**: a design on paper; nothing built or measured (about TRL 2).
+- **Prototype**: the software runs on simulated or recorded data; hardware not yet validated (about TRL 3).
+- **Parts specified**: the full hardware kit is listed but not yet built and tested.
 
-- [Kid Call: newborn goat voice recognition](https://github.com/oasisagritech/oasis-kid-call) ([live page](https://oasisagritech.org/products/kid-call/))
+A DOI makes a release citable. It does not mean the instrument is validated or peer reviewed.
 
-- [Camel Curd Optics: measuring camel-milk curd response](https://github.com/oasisagritech/oasis-camel-curd-optics) ([product page](https://oasisagritech.org/products/camel-curd-optics/))
+## Water and crops
 
-- [SalinityEye: irrigation, drainage and paired soil-extract trials](https://github.com/oasisagritech/oasis-salinityeye) ([build options](https://oasisagritech.org/products/salinityeye/#build))
+- [PivotEye: pivot-mounted potato field scanner](https://github.com/oasisagritech/oasis-pivoteye) ([page](https://oasisagritech.org/products/pivoteye/)) · prototype
+- [SalinityEye: irrigation, drainage and paired soil-extract trials](https://github.com/oasisagritech/oasis-salinityeye) ([page](https://oasisagritech.org/products/salinityeye/)) · prototype
+- [Wool Ridge: sheep-wool planting strips for drip-irrigated potato ridges](https://github.com/oasisagritech/oasis-wool-ridge) ([page](https://oasisagritech.org/products/wool-ridge/)) · prototype
+- [StemPulse: heated-probe sap flow logger](https://github.com/oasisagritech/oasis-stempulse) ([page](https://oasisagritech.org/products/stempulse/)) · concept
+- [Drumline: ant vibration listening and insect pest detection](https://github.com/oasisagritech/oasis-drumline) ([page](https://oasisagritech.org/products/drumline/)) · concept
 
-- [AquaGreen: duckweed coverage and harvest-weight study](https://github.com/oasisagritech/oasis-aquagreen) ([project page](https://oasisagritech.org/products/aquagreen/))
+## Animals and dairy
 
-- [RumenMic: livestock acoustic observation lab](https://github.com/oasisagritech/oasis-rumenmic) ([live explorer](https://oasisagritech.org/products/rumenmic/))
+- [HerdWatch: barn heat-stress observation node and tools](https://github.com/oasisagritech/ptadsp-observation-tools) ([page](https://oasisagritech.org/products/ptadsp/)) · parts specified
+- [Fish activity monitor](https://github.com/oasisagritech/oasis-fish-monitoring) ([page](https://oasisagritech.org/products/fish/)) · prototype
+- [Poultry sound monitor](https://github.com/oasisagritech/oasis-chicken-sounds-monitoring) ([page](https://oasisagritech.org/products/chicken/)) · prototype
+- [RumenMic: livestock acoustic observation lab](https://github.com/oasisagritech/oasis-rumenmic) ([page](https://oasisagritech.org/products/rumenmic/)) · prototype
+- [Kid Call: newborn goat voice recognition](https://github.com/oasisagritech/oasis-kid-call) ([page](https://oasisagritech.org/products/kid-call/)) · prototype
+- [Camel Curd Optics: measuring camel-milk curd response](https://github.com/oasisagritech/oasis-camel-curd-optics) ([page](https://oasisagritech.org/products/camel-curd-optics/)) · prototype
+- [SpectraFeed: Egyptian forage moisture study](https://github.com/oasisagritech/oasis-spectrafeed) ([page](https://oasisagritech.org/products/spectrafeed/)) · prototype
+- [Hatch listener: incubation-tray sound study](https://github.com/oasisagritech/oasis-hatch-listener) ([page](https://oasisagritech.org/products/hatch/)) · concept
+- [MilkConduct: colostrum and milk conductivity and Brix logger](https://github.com/oasisagritech/oasis-milkconduct) ([page](https://oasisagritech.org/products/milkconduct/)) · concept
+- [AmmoniaEye (PondBio): fish-pond water pod](https://github.com/oasisagritech/oasis-ammoniaeye) ([page](https://oasisagritech.org/products/ammoniaeye/)) · concept
+- [HivePulse: beehive temperature, sound and Varroa count](https://github.com/oasisagritech/oasis-hivepulse) ([page](https://oasisagritech.org/products/hivepulse/)) · concept
 
-- [BSF-Pulse: black soldier fly bin monitor](https://github.com/oasisagritech/oasis-bsf-pulse) ([single-bin lab and kit](https://oasisagritech.org/products/bsf-pulse/))
+## Circular bioeconomy
 
-- [SpectraFeed — Egyptian forage moisture study](https://github.com/oasisagritech/oasis-spectrafeed) ([spectrum viewer and build kit](https://oasisagritech.org/products/spectrafeed/))
+- [BSF-Pulse: black soldier fly bin monitor](https://github.com/oasisagritech/oasis-bsf-pulse) ([page](https://oasisagritech.org/products/bsf-pulse/)) · prototype
+- [PyroEye: kiln temperature, batch mass and soil incorporation](https://github.com/oasisagritech/oasis-pyroeye) ([page](https://oasisagritech.org/products/pyroeye/)) · prototype
+- [AquaGreen: duckweed coverage and harvest-weight study](https://github.com/oasisagritech/oasis-aquagreen) ([page](https://oasisagritech.org/products/aquagreen/)) · concept
+- [FrassPulse: bin core temperature and ammonia logger](https://github.com/oasisagritech/oasis-frasspulse) ([page](https://oasisagritech.org/products/frasspulse/)) · concept
 
-- [PyroEye: kiln temperature, batch mass and soil incorporation](https://github.com/oasisagritech/oasis-pyroeye) ([build kit](https://oasisagritech.org/products/pyroeye/))
-- [oasis-discovery: kit export validator, merger and exploratory cross-kit scan](https://github.com/oasisagritech/oasis-discovery) (synthetic demo data only)
-- [FrassPulse: bin core temperature and ammonia logger](https://github.com/oasisagritech/oasis-frasspulse) (scaffold, nothing built)
-- [StemPulse: heated-probe sap flow logger](https://github.com/oasisagritech/oasis-stempulse) (scaffold, nothing built)
-- [MilkConduct: colostrum and milk conductivity and Brix logger](https://github.com/oasisagritech/oasis-milkconduct) (scaffold, nothing built)
+## Food and farm systems
 
-Add future species as independent repositories and update the research page in animal-monitoring/index.html.
+- [SolarDry: sensor and fan-control kit for a forced-air solar dryer](https://github.com/oasisagritech/oasis-solardry) ([page](https://oasisagritech.org/products/solardry/)) · concept
+- [FreshLoop: produce-store ordering, markdown pricing and surplus diversion](https://github.com/oasisagritech/oasis-freshloop) ([page](https://oasisagritech.org/products/freshloop/)) · concept
+- [oasis-discovery: kit export validator, merger and exploratory cross-kit scan](https://github.com/oasisagritech/oasis-discovery) ([page](https://oasisagritech.org/discovery/)) · synthetic demo data only, not counted as an instrument
+
+## In this repository
+
+- [field-design/](field-design/): the Cloudflare Worker, styles and validation page used on the catalog and research library.
+- [field-design/portfolio-plan.html](field-design/portfolio-plan.html): next steps for the portfolio. Open the file in a browser.
+- [animal-monitoring/](animal-monitoring/): the original animal monitoring research page.
+
+Read the [four proposed field trials](https://oasisagritech.org/studies/validation/) for SalinityEye, BSF-Pulse, Wool Ridge and Drumline, and the [new product concepts](https://oasisagritech.org/studies/#product-concepts), each with its proposed first trial.
+
+Add a new instrument as its own repository, then list it here and on the site.
 
 ## License
 
 MIT, see [LICENSE](LICENSE).
-
-## Field validation and website design
-
-Read the [four proposed field trials](https://oasisagritech.org/studies/validation/) for SalinityEye, BSF-Pulse, Wool Ridge and Drumline. The [portfolio plan](field-design/portfolio-plan.html) covers the next steps for all 15 instruments. Open the HTML file in a browser to read it.
-
-The [website presentation source](field-design/) contains the Cloudflare Worker, styles and validation page used on the catalog and research library.
-
-The [new product concepts](https://oasisagritech.org/studies/#product-concepts) cover a brackish-water bench kit, an aquatic biomass tray, a silage and compost core logger, a hive acoustic and weight node, and a cold-chain crate logger. Each entry includes its proposed first trial.
