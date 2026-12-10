@@ -1,3 +1,4 @@
+import { plantPages } from "./plant-pages.mjs";
 import chrome from "./chrome.css";
 import library from "./library.css";
 import drum from "./drum.css";
@@ -21,6 +22,18 @@ export default {
   async fetch(request, env) {
     const path = new URL(request.url).pathname;
     if (!["GET","HEAD"].includes(request.method)) return new Response(null,{status:405,headers:{allow:"GET, HEAD"}});
+    const plantPage = plantPages.get(path);
+    if (plantPage) {
+      const [body, contentType] = plantPage;
+      return new Response(request.method === "HEAD" ? null : body, {
+        headers: { "content-type": contentType, "cache-control": "public, max-age=120" }
+      });
+    }
+    if (!path.endsWith("/") && plantPages.has(path + "/")) {
+      const destination = new URL(request.url);
+      destination.pathname += "/";
+      return Response.redirect(destination.toString(), 308);
+    }
     if(path==="/studies/validation/") return new Response(request.method==="HEAD"?null:validation,{headers:{"content-type":"text/html; charset=utf-8","x-oasis-design":"field-1"}});
     const style = styles[path];
     const service = style?.[0] ?? (path==="/studies/"?"STUDIES":"CATALOG");
@@ -35,7 +48,7 @@ export default {
     if (path === "/studies/") {
       return new HTMLRewriter().on("main nav", {
         element(nav) {
-          nav.prepend('<a href="#product-concepts">New product concepts</a><a href="/studies/validation/">Field validation protocols</a>', {html: true});
+          nav.prepend('<a href="/studies/plant-senses/">What plants know</a><a href="#product-concepts">New product concepts</a><a href="/studies/validation/">Field validation protocols</a>', {html: true});
           nav.after(concepts, {html: true});
         }
       }).transform(html);

@@ -11,6 +11,13 @@
         "**/*.html"
       ],
       "fallthrough": true
+    },
+    {
+      "type": "Data",
+      "globs": [
+        "**/*.zip"
+      ],
+      "fallthrough": true
     }
   ],
   "services": [
@@ -74,6 +81,118 @@
     },
     {
       "pattern": "www.oasisagritech.org/products/spectrafeed/kit/software/viewer.html",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/studies/plant-senses",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/studies/plant-senses/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/canopy-spectrum",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/canopy-spectrum/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/leaf-headspace",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/leaf-headspace/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/tray-brush",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/tray-brush/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/leaf-vibration",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/leaf-vibration/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/shoot-angle",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/shoot-angle/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/drought-history",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "oasisagritech.org/products/drought-history/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/studies/plant-senses",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/studies/plant-senses/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/canopy-spectrum",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/canopy-spectrum/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/leaf-headspace",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/leaf-headspace/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/tray-brush",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/tray-brush/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/leaf-vibration",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/leaf-vibration/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/shoot-angle",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/shoot-angle/*",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/drought-history",
+      "zone_name": "oasisagritech.org"
+    },
+    {
+      "pattern": "www.oasisagritech.org/products/drought-history/*",
       "zone_name": "oasisagritech.org"
     }
   ]

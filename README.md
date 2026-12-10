@@ -10,6 +10,17 @@ The site lists **22 instruments**. None has finished a field trial yet. Their st
 
 A DOI makes a release citable. It does not mean the instrument is validated or peer reviewed.
 
+## Plant senses research programme
+
+[What plants know](https://oasisagritech.org/studies/plant-senses/) contains six proposed instruments with separate studies, offline analysis kits and public repositories. Each is awaiting bench calibration and a plant trial.
+
+- [Canopy Spectrum](https://github.com/oasisagritech/oasis-canopy-spectrum) · Sight
+- [Leaf Headspace](https://github.com/oasisagritech/oasis-leaf-headspace) · Smell
+- [Tray Brush](https://github.com/oasisagritech/oasis-tray-brush) · Touch
+- [Leaf Vibration](https://github.com/oasisagritech/oasis-leaf-vibration) · Vibration
+- [Shoot Angle](https://github.com/oasisagritech/oasis-shoot-angle) · Posture and gravity
+- [Drought History](https://github.com/oasisagritech/oasis-drought-history) · Memory
+
 ## Water and crops
 
 - [PivotEye: pivot-mounted potato field scanner](https://github.com/oasisagritech/oasis-pivoteye) ([page](https://oasisagritech.org/products/pivoteye/)) · prototype
