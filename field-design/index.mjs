@@ -29,7 +29,7 @@ export default {
         headers: { "content-type": contentType, "cache-control": "public, max-age=120" }
       });
     }
-    if (!path.endsWith("/") && plantPages.has(path + "/")) {
+    if (path === "/studies/validation" || (!path.endsWith("/") && plantPages.has(path + "/"))) {
       const destination = new URL(request.url);
       destination.pathname += "/";
       return Response.redirect(destination.toString(), 308);
@@ -53,6 +53,7 @@ export default {
         }
       }).transform(html);
     }
+    if (path !== "/products/spectrafeed/kit/software/viewer.html") return html;
     return new HTMLRewriter().on("style",{element(e){e.append(viewer,{html:true})}}).on("main small",{element(e){e.setInnerContent('<a href="/products/spectrafeed/">SpectraFeed</a> / Spectrum viewer',{html:true})}}).transform(html);
   }
 };
