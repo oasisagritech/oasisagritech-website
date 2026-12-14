@@ -2,7 +2,7 @@
 
 Pages and presentation code for [oasisagritech.org](https://oasisagritech.org/), an open agricultural engineering project that designs sensing instruments for farms, fish ponds, apiaries and small food businesses in Egypt and the wider Middle East and North Africa. Every instrument has its own repository, and every release is archived on Zenodo with a DOI.
 
-The site lists **22 instruments**. None has finished a field trial yet. Their stages, as shown on the site:
+The site lists **33 instruments**. None has finished a field trial yet. Their stages, as shown on the site:
 
 - **Concept**: a design on paper; nothing built or measured (about TRL 2).
 - **Prototype**: the software runs on simulated or recorded data; hardware not yet validated (about TRL 3).
@@ -20,6 +20,20 @@ A DOI makes a release citable. It does not mean the instrument is validated or p
 - [Leaf Vibration](https://github.com/oasisagritech/oasis-leaf-vibration) · Vibration
 - [Shoot Angle](https://github.com/oasisagritech/oasis-shoot-angle) · Posture and gravity
 - [Drought History](https://github.com/oasisagritech/oasis-drought-history) · Memory
+
+## Plant signal instruments
+
+Five concept instruments for listening to plants, with a proposed [orchard study](https://oasisagritech.org/studies/orchard-plant-signals/).
+
+- [XylemPop: xylem acoustic-emission node](https://github.com/oasisagritech/oasis-xylempop) ([page](https://oasisagritech.org/products/xylempop/)) · concept
+- [StemVolt: stem bio-potential node with weather reference](https://github.com/oasisagritech/oasis-stemvolt) ([page](https://oasisagritech.org/products/stemvolt/)) · concept
+- [TurgorClip: leaf thickness capacitance clip](https://github.com/oasisagritech/oasis-turgorclip) ([page](https://oasisagritech.org/products/turgorclip/)) · concept
+- [FluoroLeaf: chlorophyll fluorescence clip](https://github.com/oasisagritech/oasis-fluoroleaf) ([page](https://oasisagritech.org/products/fluoroleaf/)) · concept
+- [RhizoGrid: root-zone soil-potential array](https://github.com/oasisagritech/oasis-rhizogrid) ([page](https://oasisagritech.org/products/rhizogrid/)) · concept
+
+## Printable parts
+
+[3D designs](https://oasisagritech.org/designs/) holds OpenSCAD source and STL files for 32 instruments and the cut patterns for Wool Ridge. The CAD is rendered; nothing has been sliced or printed yet.
 
 ## Water and crops
 
