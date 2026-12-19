@@ -1,8 +1,10 @@
 # Oasis Agritech: research instruments and prototypes
 
+> **Archived on 19 December 2026.** This repository holds an earlier version of the oasisagritech.org pages and is kept read-only for reference. The live site, [oasisagritech.org](https://oasisagritech.org/), now lists 39 instruments, and the source for most of them is in its own repository under [github.com/oasisagritech](https://github.com/oasisagritech). The counts below are as they stood when this repository was last updated.
+
 Pages and presentation code for [oasisagritech.org](https://oasisagritech.org/), an open agricultural engineering project that designs sensing instruments for farms, fish ponds, apiaries and small food businesses in Egypt and the wider Middle East and North Africa. Every instrument has its own repository, and every release is archived on Zenodo with a DOI.
 
-The site lists **33 instruments**. None has finished a field trial yet. Their stages, as shown on the site:
+At the time, the site listed **33 instruments**. None has finished a field trial yet. Their stages, as shown on the site:
 
 - **Concept**: a design on paper; nothing built or measured (about TRL 2).
 - **Prototype**: the software runs on simulated or recorded data; hardware not yet validated (about TRL 3).
