@@ -1,0 +1,14 @@
+version = 1
+SPDX-PackageName = "oasisagritech-website"
+SPDX-PackageSupplier = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+SPDX-PackageDownloadLocation = "https://github.com/oasisagritech/oasisagritech-website"
+
+# Later entries win over earlier ones. A licence tag inside a file wins over all of them.
+
+# Everything in this repository is MIT licensed (see README).
+[[annotations]]
+path = ["**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Hicham Haddad (Oasis Agritech)"
+SPDX-License-Identifier = "MIT"
+
